@@ -78,7 +78,7 @@ Milestones group issues by project phase. They have no due dates for now.
 | Milestone | Scope | State |
 |-----------|-------|-------|
 | `Repository setup` | GitHub configuration, base files and Wiki | Closed once #6 is done |
-| `Planning` | Lessons from Scriba, MVP scope, tech stack decisions (ADRs) | Open |
+| `Planning` | Vision, MVP scope, design and tech stack decisions (ADRs) | Open |
 | `MVP` | First usable version | Open |
 
 Every issue and pull request belongs to a milestone.
