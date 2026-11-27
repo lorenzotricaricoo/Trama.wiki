@@ -15,6 +15,7 @@ configured, and how work moves from an idea to the `main` branch.
 | [Security](Security) | Dependabot, secret scanning, vulnerability reporting |
 | [GitHub Actions](GitHub-Actions) | Which actions can run and with which permissions |
 | [Workflow](Workflow) | Issue → branch → pull request → squash merge |
+| [Labels and Milestones](Labels-and-Milestones) | How issues are classified and grouped by phase |
 
 ## Keeping this Wiki up to date
 

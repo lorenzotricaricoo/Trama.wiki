@@ -12,6 +12,10 @@ Every piece of work starts from an issue that describes the context, the tasks a
 what is out of scope. Use the **Bug report** or **Feature request** form, or a free-form
 issue from the CLI for maintenance work.
 
+Give every issue a type label, at least one area label and a milestone
+(see [[Labels and Milestones|Labels-and-Milestones]]). The pull request that closes
+it gets the same labels and milestone.
+
 ## 2. Branch
 
 Create a branch from an up-to-date `main`:
