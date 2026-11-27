@@ -1,0 +1,59 @@
+# Workflow
+
+Every change to the repository follows the same path.
+
+```
+issue  →  branch  →  pull request (Closes #N)  →  squash merge  →  issue closed
+```
+
+## 1. Issue
+
+Every piece of work starts from an issue that describes the context, the tasks and
+what is out of scope. Use the **Bug report** or **Feature request** form, or a free-form
+issue from the CLI for maintenance work.
+
+## 2. Branch
+
+Create a branch from an up-to-date `main`:
+
+```
+<type>/<issue-number>-<short-description>
+```
+
+Examples: `docs/3-readme-templates`, `feat/12-dictation-hotkey`, `fix/20-audio-crash`.
+
+## 3. Commits
+
+Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/):
+
+| Type | Use for |
+|------|---------|
+| `feat` | A new feature |
+| `fix` | A bug fix |
+| `docs` | Documentation only |
+| `chore` | Maintenance, configuration, tooling |
+| `refactor` | Code changes that neither fix a bug nor add a feature |
+| `test` | Tests only |
+| `ci` | CI workflows |
+
+## 4. Pull request
+
+Open a pull request to `main`. The description follows the template in
+`.github/pull_request_template.md` and **must contain `Closes #N`**, so the issue is
+linked and closes automatically on merge.
+
+## 5. Merge
+
+Pull requests are merged with **squash** only. The commit on `main` takes the pull
+request title and description. The branch is deleted automatically.
+
+Then update the local copy:
+
+```bash
+git switch main && git pull --ff-only && git fetch --prune
+```
+
+## Wiki changes
+
+The Wiki is a separate repository (`Trama.wiki.git`) without pull requests or rulesets.
+Wiki changes still start from an issue, which is closed manually once the pages are published.
