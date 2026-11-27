@@ -14,6 +14,9 @@ Configured in [#2](https://github.com/lorenzotricaricoo/Trama/issues/2).
 
 Stack topics (for example `rust`) will be added once the stack is decided.
 
+**Social preview image:** not set yet, waiting for the project logo. Until then GitHub
+shows its automatic preview (owner avatar and repository name).
+
 ## Features
 
 | Feature | Status | Used for |
@@ -25,6 +28,17 @@ Stack topics (for example `rust`) will be added once the stack is decided.
 
 Blank issues are disabled: new issues use the **Bug report** or **Feature request**
 forms in `.github/ISSUE_TEMPLATE/`.
+
+### Discussions categories
+
+Configured in [#7](https://github.com/lorenzotricaricoo/Trama/issues/7). The default
+`General`, `Polls` and `Show and tell` categories were removed.
+
+| Category | Who can start a discussion | Used for |
+|----------|----------------------------|----------|
+| Announcements | Maintainers only | Project updates |
+| Q&A | Anyone | Questions; an answer can be marked as accepted |
+| Ideas | Anyone | Feature ideas before they become issues |
 
 ## Pull requests and merge
 
