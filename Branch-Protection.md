@@ -18,6 +18,7 @@ The default branch (`~DEFAULT_BRANCH`), currently `main`. Enforcement: **active*
 | — Required approvals | **0**: with a single maintainer, authors cannot approve their own pull requests |
 | — Require conversation resolution | All review threads must be resolved before merging |
 | — Allowed merge methods | Squash only |
+| Require status checks to pass | The **Frontend** and **Rust** jobs of the CI workflow must pass, on a branch up to date with `main`. Added in [#21](https://github.com/lorenzotricaricoo/Trama/issues/21) |
 
 ## Bypass
 
@@ -30,6 +31,5 @@ Even small changes go through a branch and a pull request.
 
 ## Planned additions
 
-- **Required status checks**: added together with the first CI workflow.
 - **Tag ruleset for `v*`**: added when releases start, so only the maintainer can
   create, move or delete release tags.
