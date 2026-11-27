@@ -1,6 +1,6 @@
 # Labels and Milestones
 
-Configured in [#6](https://github.com/lorenzotricaricoo/Trama/issues/6).
+Configured in [#6](https://github.com/lorenzotricaricoo/Trama/issues/6). The `spike` and `design` types and the `knowledge`, `agents` and `providers` areas were added with the Planning milestone.
 
 ## Labels
 
@@ -15,6 +15,8 @@ and, when useful, a platform, a priority and a status.
 | `enhancement` | New feature or improvement (set by the Feature request form) |
 | `documentation` | Documentation only |
 | `chore` | Maintenance, configuration, tooling |
+| `spike` | Time-boxed experiment that answers a technical question |
+| `design` | Information architecture, visual design, prototypes |
 
 ### Area
 
@@ -25,7 +27,10 @@ and, when useful, a platform, a priority and a status.
 | `area: dictation` | Dictation and text insertion |
 | `area: meetings` | Meeting recording and notes |
 | `area: ui` | User interface |
-| `area: storage` | Data, search and export |
+| `area: storage` | Database, index and export |
+| `area: knowledge` | Curator, entities, wiki pages, chat and search |
+| `area: agents` | MCP server and CLI for AI agents |
+| `area: providers` | LLM and embedding providers and model configuration |
 | `area: build` | Build, packaging, CI and releases |
 | `area: repo` | GitHub configuration and project docs |
 
