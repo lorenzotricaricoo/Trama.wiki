@@ -77,8 +77,12 @@ Milestones group issues by project phase. They have no due dates for now.
 
 | Milestone | Scope | State |
 |-----------|-------|-------|
-| `Repository setup` | GitHub configuration, base files and Wiki | Closed once #6 is done |
-| `Planning` | Vision, MVP scope, design and tech stack decisions (ADRs) | Open |
-| `MVP` | First usable version | Open |
+| `Repository setup` | GitHub configuration, base files and Wiki | Closed |
+| `Planning` | Vision, MVP scope, design and tech stack decisions (ADRs) | Closed |
+| `MVP` | Phase 1 of the vision: record, transcribe, summarize and search; released as 0.1.0 | Open until the last check, #31 |
+| `Phase 2: The curator` | Projects and people found automatically, with their items; wiki pages with citations; review queue; undoable history; released as 0.2.0 | Closed |
+
+A phase's milestone closes with its release. Follow-up work after the release, such as the
+documentation of the new version, can still be filed in it.
 
 Every issue and pull request belongs to a milestone.
