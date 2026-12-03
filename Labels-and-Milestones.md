@@ -73,16 +73,26 @@ can be added back when external contributors arrive.
 
 ## Milestones
 
-Milestones group issues by project phase. They have no due dates for now.
+Milestones group issues by project phase and, after a release, by patch release. They have no due dates for now.
 
 | Milestone | Scope | State |
 |-----------|-------|-------|
 | `Repository setup` | GitHub configuration, base files and Wiki | Closed |
 | `Planning` | Vision, MVP scope, design and tech stack decisions (ADRs) | Closed |
-| `MVP` | Phase 1 of the vision: record, transcribe, summarize and search; released as 0.1.0 | Open until the last check, #31 |
+| `MVP` | Phase 1 of the vision: record, transcribe, summarize and search; released as 0.1.0 | Closed |
 | `Phase 2: The curator` | Projects and people found automatically, with their items; wiki pages with citations; review queue; undoable history; released as 0.2.0 | Closed |
+| `0.2.1` | Second read and trash: the bugs of the 0.2.0 review that touch real data | Closed |
+| `0.2.2` | A curator that is robust and measured: atomic runs, provider client, calibration of split extraction | Closed |
+| `0.2.3` | The curator stops asking about items ([ADR 0010](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/adr/0010-curator-asks-only-about-people-and-projects.md)); UI state and diagnosis | Closed |
+| `0.2.4` | The core owns the rules: edit rules, read models and errors out of the shell | Open |
+| `0.2.5` | Contract and tests: generated types, shared fixtures and UI pieces | Open |
+| `0.2.6` | Cleanup: dead code, large files, docs, Wiki and CI | Open |
+| `0.2.7` | Closed without a release: its issues were rewritten after ADR 0010 and moved to 0.2.3 and 0.2.4 | Closed |
+| `Windows` | Trama on Windows: a development build that opens, then recording, the credential store and the installer | Open |
+| `Maintenance` | Dependency updates and upkeep that belong to no release | Open, never closes |
 
-A phase's milestone closes with its release. Follow-up work after the release, such as the
+A phase's or a patch release's milestone closes with its release. The issues of a patch
+release are opened when that release starts. Follow-up work after the release, such as the
 documentation of the new version, can still be filed in it.
 
 Every issue and pull request belongs to a milestone.

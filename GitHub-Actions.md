@@ -6,10 +6,14 @@ Settings under Settings → Actions → General. Configured in [#2](https://gith
 
 | Workflow | File | Runs on | Jobs |
 |----------|------|---------|------|
-| **CI** | `.github/workflows/ci.yml` | Every pull request and every push to `main` | **Frontend** (Ubuntu): Prettier, ESLint, TypeScript, Vitest, Vite build · **Rust** (macOS, Apple Silicon): rustfmt, clippy with `-D warnings`, tests |
+| **CI** | `.github/workflows/ci.yml` | Every pull request and every push to `main` | **Frontend** (Ubuntu): Prettier, ESLint, TypeScript, Vitest, Vite build · **Rust** (Ubuntu): rustfmt, clippy with `-D warnings`, tests · **Rust (macOS)** (Apple Silicon): the same checks on the platform the app ships for · **Curator eval** (Ubuntu): the evaluation set and its mock runs, no provider call |
 
-Added in [#21](https://github.com/lorenzotricaricoo/Trama/issues/21). Both jobs are required
-checks on `main` (see [[Branch Protection|Branch-Protection]]). A new push to a pull request
+Added in [#21](https://github.com/lorenzotricaricoo/Trama/issues/21). **Frontend** and **Rust**
+are required checks on `main` (see [[Branch Protection|Branch-Protection]]). The required
+**Rust** job moved to Ubuntu in [#219](https://github.com/lorenzotricaricoo/Trama/issues/219),
+because GitHub often assigns no macOS runner: **Rust (macOS)** does not block a merge, so
+clippy and the tests are run on a Mac before a tag (see the
+[releasing guide](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/development/releasing.md)). A new push to a pull request
 cancels the run still in progress; actions check out without persisted credentials.
 
 ## Dependabot
