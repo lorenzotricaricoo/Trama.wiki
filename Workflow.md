@@ -9,7 +9,8 @@ issue  →  branch  →  pull request (Closes #N)  →  squash merge  →  issue
 ## 1. Issue
 
 Every piece of work starts from an issue that describes the context, the tasks and
-what is out of scope. Use the **Bug report** or **Feature request** form, or a free-form
+what is out of scope. Use the **Bug report**, **Feature request** or **Post-release
+review** form (the last one is the maintainer's look back at a release), or a free-form
 issue from the CLI for maintenance work.
 
 Give every issue a type label, at least one area label and a milestone
@@ -56,6 +57,12 @@ Then update the local copy:
 ```bash
 git switch main && git pull --ff-only && git fetch --prune
 ```
+
+## Releases
+
+A release is a version bump in a pull request, then a tag, a signed `.dmg` and a GitHub
+Release, all done by the maintainer: see the
+[releasing guide](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/development/releasing.md).
 
 ## Wiki changes
 

@@ -7,12 +7,10 @@ Configured in [#2](https://github.com/lorenzotricaricoo/Trama/issues/2).
 | Setting | Value |
 |---------|-------|
 | Visibility | Public |
-| Description | Desktop app for meetings, transcription and dictation — macOS & Windows. |
+| Description | Meetings and notes that organize themselves: local transcription, summaries, and projects and people kept up to date by an AI curator, with citations. macOS. |
 | Website | Empty (to be added when there is a project page) |
-| Topics | `desktop-app`, `macos`, `windows`, `transcription`, `speech-to-text`, `dictation`, `meeting-notes` |
+| Topics | `desktop-app`, `knowledge-base`, `local-first`, `macos`, `meeting-notes`, `second-brain`, `speech-to-text`, `tauri`, `transcription` |
 | License | MIT |
-
-Stack topics (for example `rust`) will be added once the stack is decided.
 
 **Social preview image:** not set yet, waiting for the project logo. Until then GitHub
 shows its automatic preview (owner avatar and repository name).
@@ -26,8 +24,17 @@ shows its automatic preview (owner avatar and repository name).
 | Wiki | On | This documentation |
 | Discussions | On | Questions and ideas (linked from the issue chooser) |
 
-Blank issues are disabled: new issues use the **Bug report** or **Feature request**
-forms in `.github/ISSUE_TEMPLATE/`.
+Blank issues are disabled: new issues use one of the three forms in
+`.github/ISSUE_TEMPLATE/`:
+
+| Form | Label | Used for |
+|------|-------|----------|
+| **Bug report** | `bug` | Something that does not work as expected |
+| **Feature request** | `enhancement` | A new feature or an improvement |
+| **Post-release review** | `chore`, `area: repo` | The look back at a release once it is out (maintainer), the last step of the [releasing guide](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/development/releasing.md) |
+
+The issue chooser also links to Discussions (questions and ideas) and to the private
+security advisory form.
 
 ### Discussions categories
 

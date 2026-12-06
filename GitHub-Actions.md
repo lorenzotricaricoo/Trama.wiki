@@ -20,8 +20,8 @@ cancels the run still in progress; actions check out without persisted credentia
 
 `.github/dependabot.yml` checks GitHub Actions, Cargo and npm (`apps/desktop`) every week.
 Minor and patch updates are grouped into one pull request per ecosystem; the pull requests get
-the `chore` and `area: build` labels and the `MVP` milestone. Dependabot pull requests are the
-only ones that do not start from an issue.
+the `chore` and `area: build` labels and the `Maintenance` milestone. Dependabot pull requests
+are the only ones that do not start from an issue.
 
 ## Allowed actions
 
