@@ -6,7 +6,7 @@ Settings under Settings → Actions → General. Configured in [#2](https://gith
 
 | Workflow | File | Runs on | Jobs |
 |----------|------|---------|------|
-| **CI** | `.github/workflows/ci.yml` | Every pull request and every push to `main` | **Frontend** (Ubuntu): Prettier, ESLint, TypeScript, Vitest, Vite build · **Rust** (Ubuntu): rustfmt, clippy with `-D warnings`, tests · **Rust (macOS)** (Apple Silicon): the same checks on the platform the app ships for · **Curator eval** (Ubuntu): the evaluation set and its mock runs, no provider call |
+| **CI** | `.github/workflows/ci.yml` | Every pull request and every push to `main` | **Frontend** (Ubuntu): Prettier, ESLint, TypeScript, Vitest, Vite build, and a warning (never a failure) that lists the source files over 800 lines · **Rust** (Ubuntu): rustfmt, clippy with `-D warnings`, tests · **Rust (macOS)** (Apple Silicon): the same checks on the platform the app ships for, plus clippy and the tests of the core with the `screencapturekit` feature · **Curator eval** (Ubuntu): the evaluation set and its mock runs, no provider call |
 
 Added in [#21](https://github.com/lorenzotricaricoo/Trama/issues/21). **Frontend** and **Rust**
 are required checks on `main` (see [[Branch Protection|Branch-Protection]]). The required
@@ -15,6 +15,8 @@ because GitHub often assigns no macOS runner: **Rust (macOS)** does not block a 
 clippy and the tests are run on a Mac before a tag (see the
 [releasing guide](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/development/releasing.md)). A new push to a pull request
 cancels the run still in progress; actions check out without persisted credentials.
+The long-files warning and the `screencapturekit` tests were added in
+[#278](https://github.com/lorenzotricaricoo/Trama/issues/278).
 
 ## Dependabot
 
