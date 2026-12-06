@@ -85,7 +85,7 @@ Milestones group issues by project phase and, after a release, by patch release.
 | `0.2.2` | A curator that is robust and measured: atomic runs, provider client, calibration of split extraction | Closed |
 | `0.2.3` | The curator stops asking about items ([ADR 0010](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/adr/0010-curator-asks-only-about-people-and-projects.md)); UI state and diagnosis | Closed |
 | `0.2.4` | The core owns the rules: edit rules, read models and errors out of the shell | Closed |
-| `0.2.5` | Contract and tests: generated types, shared fixtures and UI pieces | Open |
+| `0.2.5` | Contract and tests: generated types, shared fixtures and UI pieces; source text read as data, and a checked model step for the copies of a long meeting | Closed |
 | `0.2.6` | Cleanup: dead code, large files, docs, Wiki and CI | Open |
 | `0.2.7` | Closed without a release: its issues were rewritten after ADR 0010 and moved to 0.2.3 and 0.2.4 | Closed |
 | `Windows` | Trama on Windows: a development build that opens, then recording, the credential store and the installer | Open |
