@@ -87,7 +87,7 @@ Milestones group issues by project phase and, after a release, by patch release.
 | `0.2.4` | The core owns the rules: edit rules, read models and errors out of the shell | Closed |
 | `0.2.5` | Contract and tests: generated types, shared fixtures and UI pieces; source text read as data, and a checked model step for the copies of a long meeting | Closed |
 | `0.2.6` | The copies of a long meeting, tuned and measured; links measured on split sources; the test seams of the reviews; Tauri crates and npm packages on the same minor | Closed |
-| `0.2.7` | Closed without a release: its issues were rewritten after ADR 0010 and moved to 0.2.3 and 0.2.4 | Closed |
+| `0.2.7` | Cleanup after the 0.2.0 review: dead code, large files, docs, Wiki and CI. Reopened on 6 December 2026: its first issues were rewritten after ADR 0010 and moved to 0.2.3 and 0.2.4 | Open |
 | `Windows` | Trama on Windows: a development build that opens, then recording, the credential store and the installer | Open |
 | `Maintenance` | Dependency updates and upkeep that belong to no release | Open, never closes |
 
