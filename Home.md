@@ -6,8 +6,10 @@ date with your own AI provider. It runs on macOS only (14.2+, Apple silicon) for
 
 The project is released: **0.2.0** closes phase 1 (record, transcribe, summarize, notes,
 search) and phase 2 (the curator) of the [vision](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/vision.md).
-The current version is **0.2.6**: the patch releases 0.2.1 to 0.2.6 work through the
-[review of 0.2.0](https://github.com/lorenzotricaricoo/Trama/issues/147), one milestone each.
+The current version is **0.2.7**: the patch releases 0.2.1 to 0.2.6 work through the
+[review of 0.2.0](https://github.com/lorenzotricaricoo/Trama/issues/147), one milestone each,
+and 0.2.7 starts phase 3 with a first version of the MCP connection, which lets Claude read
+the library.
 The decisions behind it are the
 [ADRs](https://github.com/lorenzotricaricoo/Trama/tree/main/docs/adr), and how a version is
 published is in the [releasing guide](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/development/releasing.md).
