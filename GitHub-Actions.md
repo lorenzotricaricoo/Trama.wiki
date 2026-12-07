@@ -8,8 +8,8 @@ Settings under Settings → Actions → General. Configured in [#2](https://gith
 |----------|------|---------|------|
 | **CI** | `.github/workflows/ci.yml` | Every pull request and every push to `main` | **Frontend** (Ubuntu): Prettier, ESLint, TypeScript, Vitest, Vite build, and a warning (never a failure) that lists the source files over 800 lines · **Rust** (Ubuntu): rustfmt, clippy with `-D warnings`, tests · **Rust (macOS)** (Apple Silicon): the same checks on the platform the app ships for, plus clippy and the tests of the core with the `screencapturekit` feature · **Curator eval** (Ubuntu): the evaluation set and its mock runs, no provider call |
 
-Added in [#21](https://github.com/lorenzotricaricoo/Trama/issues/21). **Frontend** and **Rust**
-are required checks on `main` (see [[Branch Protection|Branch-Protection]]). The required
+Added in [#21](https://github.com/lorenzotricaricoo/Trama/issues/21). **Frontend**, **Rust** and
+**Curator eval** are required checks on `main` (see [[Branch Protection|Branch-Protection]]). The required
 **Rust** job moved to Ubuntu in [#219](https://github.com/lorenzotricaricoo/Trama/issues/219),
 because GitHub often assigns no macOS runner: **Rust (macOS)** does not block a merge, so
 clippy and the tests are run on a Mac before a tag (see the

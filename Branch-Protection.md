@@ -2,6 +2,7 @@
 
 `main` is protected by the repository ruleset **Protect main**
 (Settings → Rules → Rulesets). Configured in [#2](https://github.com/lorenzotricaricoo/Trama/issues/2).
+Release tags have a ruleset of their own, [**Protect release tags**](#release-tags).
 
 ## Target
 
@@ -18,7 +19,7 @@ The default branch (`~DEFAULT_BRANCH`), currently `main`. Enforcement: **active*
 | — Required approvals | **0**: with a single maintainer, authors cannot approve their own pull requests |
 | — Require conversation resolution | All review threads must be resolved before merging |
 | — Allowed merge methods | Squash only |
-| Require status checks to pass | The **Frontend** and **Rust** jobs of the CI workflow must pass. The branch does not have to be up to date with `main` (the ruleset has "Require branches to be up to date before merging" off), so a pull request can merge on a check that ran on an older `main`. Added in [#21](https://github.com/lorenzotricaricoo/Trama/issues/21) |
+| Require status checks to pass | The **Frontend**, **Rust** and **Curator eval** jobs of the CI workflow must pass. The branch does not have to be up to date with `main` (the ruleset has "Require branches to be up to date before merging" off), so a pull request can merge on a check that ran on an older `main`. Added in [#21](https://github.com/lorenzotricaricoo/Trama/issues/21); **Curator eval** became required on 7 December 2026 ([#278](https://github.com/lorenzotricaricoo/Trama/issues/278)) |
 
 ## Bypass
 
@@ -31,16 +32,26 @@ Even small changes go through a branch and a pull request.
 
 ## Release tags
 
-There is no ruleset on tags: **Protect main** is the only ruleset of the repository. The
-nine releases published so far (`v0.1.0-alpha.1` to `v0.2.6`) are tagged by the maintainer
-from their Mac ([releasing guide](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/development/releasing.md)),
-and nothing stops anyone with write access from moving or deleting a `v*` tag.
+Tags that match `v*` are protected by the ruleset **Protect release tags**, added on
+7 December 2026 ([#277](https://github.com/lorenzotricaricoo/Trama/issues/277)).
+Enforcement: **active**.
+
+| Rule | Effect |
+|------|--------|
+| Restrict creations | A `v*` tag cannot be created |
+| Restrict updates | A `v*` tag cannot be moved to another commit |
+| Restrict deletions | A `v*` tag cannot be deleted |
+
+| Who | Mode | Meaning |
+|-----|------|---------|
+| Repository admin role | **Always** | The maintainer can create, move or delete a release tag; nobody else with write access can |
+
+Releases are tagged by the maintainer from their Mac
+([releasing guide](https://github.com/lorenzotricaricoo/Trama/blob/main/docs/development/releasing.md)),
+so the bypass is how every release tag is made. No workflow creates tags.
 
 ## Planned additions
 
-- **Tag ruleset for `v*`**: still to do, so that only the maintainer can create, move or
-  delete release tags. It is a repository setting, tracked in
-  [#277](https://github.com/lorenzotricaricoo/Trama/issues/277).
 - **Up-to-date branches**: the status check rule can require a branch to be up to date
   with `main`; it is off today. Turn it on, or leave it off on purpose, and say which
   here.
